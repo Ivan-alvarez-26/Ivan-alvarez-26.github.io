@@ -1,0 +1,152 @@
+/* ==========================================================
+   ESPAGUETIFICACIÓN DE LA PÁGINA
+   ========================================================== */
+
+/*
+   La página completa es atraída hacia el centro
+   de la pantalla, donde aparece el agujero negro.
+
+   Primero hay una contracción gravitacional suave.
+   Después el contenido se comprime horizontalmente
+   y se estira verticalmente antes de desaparecer.
+*/
+
+body.black-hole-active #main {
+  position: relative;
+
+  transform-origin: 50% 50%;
+
+  animation:
+    spaghettification 2.2s forwards
+    cubic-bezier(0.65, 0, 0.85, 1);
+
+  will-change:
+    transform,
+    filter,
+    opacity;
+}
+
+
+@keyframes spaghettification {
+
+  /* Página normal */
+  0% {
+    transform:
+      perspective(1000px)
+      scaleX(1)
+      scaleY(1);
+
+    filter:
+      blur(0px)
+      brightness(1);
+
+    opacity: 1;
+  }
+
+
+  /*
+     Primera respuesta gravitacional.
+
+     La página se comprime ligeramente
+     hacia el agujero negro.
+  */
+  20% {
+    transform:
+      perspective(1000px)
+      scaleX(0.96)
+      scaleY(1.02);
+
+    filter:
+      blur(0px)
+      brightness(0.95);
+
+    opacity: 1;
+  }
+
+
+  /*
+     Comienza la deformación visible.
+  */
+  40% {
+    transform:
+      perspective(1000px)
+      scaleX(0.78)
+      scaleY(1.12);
+
+    filter:
+      blur(0.5px)
+      brightness(0.85);
+
+    opacity: 1;
+  }
+
+
+  /*
+     Espaguetificación.
+  */
+  60% {
+    transform:
+      perspective(1000px)
+      scaleX(0.42)
+      scaleY(1.45);
+
+    filter:
+      blur(1.5px)
+      brightness(0.7);
+
+    opacity: 0.95;
+  }
+
+
+  /*
+     El contenido comienza a formar
+     una estructura muy delgada.
+  */
+  75% {
+    transform:
+      perspective(1000px)
+      scaleX(0.16)
+      scaleY(2.0);
+
+    filter:
+      blur(3px)
+      brightness(0.5);
+
+    opacity: 0.8;
+  }
+
+
+  /*
+     Última fase visible.
+  */
+  88% {
+    transform:
+      perspective(1000px)
+      scaleX(0.035)
+      scaleY(3.2);
+
+    filter:
+      blur(6px)
+      brightness(0.25);
+
+    opacity: 0.45;
+  }
+
+
+  /*
+     La página cruza el horizonte.
+  */
+  100% {
+    transform:
+      perspective(1000px)
+      scaleX(0.001)
+      scaleY(5);
+
+    filter:
+      blur(12px)
+      brightness(0);
+
+    opacity: 0;
+  }
+
+}

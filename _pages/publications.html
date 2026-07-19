@@ -1,36 +1,82 @@
 ---
 layout: archive
-title: "Publications"
+title: "Publicaciones"
 permalink: /publications/
 author_profile: true
 ---
 
+<p>
+Aquí encontrarás una lista de mis publicaciones científicas. También puedes consultar mi
 {% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+<a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">
+  perfil de Google Scholar
+</a>.
 {% endif %}
+</p>
 
-{% include base_path %}
+<hr>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+{% assign publications = site.publications | sort: "date" | reverse %}
 
+{% for post in publications %}
 
+<div style="margin-bottom: 2.5em;">
 
+  <h2 style="margin-bottom: 0.4em;">
+    {{ forloop.index }}.
+    <a href="{{ post.url | relative_url }}">
+      {{ post.title }}
+    </a>
+  </h2>
+
+  <p style="margin-bottom: 0.8em;">
+    <strong>{{ post.venue }}</strong>
+    {% if post.volume %}
+      <strong>{{ post.volume }}</strong>,
+    {% endif %}
+    {% if post.pages %}
+      {{ post.pages }}
+    {% endif %}
+    ({{ post.date | date: "%Y" }})
+  </p>
+
+  {% if post.summary %}
+  <p>
+    {{ post.summary }}
+  </p>
+  {% endif %}
+
+  <p>
+    {% if post.paperurl %}
+      <a href="{{ post.paperurl }}"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="btn btn--primary">
+        Artículo
+      </a>
+    {% endif %}
+
+    {% if post.arxivurl %}
+      <a href="{{ post.arxivurl }}"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="btn btn--primary">
+        arXiv
+      </a>
+    {% endif %}
+
+    {% if post.dataurl %}
+      <a href="{{ post.dataurl }}"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="btn btn--primary">
+        Datos
+      </a>
+    {% endif %}
+  </p>
+
+</div>
+
+<hr>
+
+{% endfor %}

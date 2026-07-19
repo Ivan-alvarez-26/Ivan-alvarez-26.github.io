@@ -9,10 +9,12 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name / Site Title"
+title: "Iván Álvarez-Rios"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+name                     : &name "Iván Álvarez-Rios"
+description: >
+  Computational Physicist working on ultralight dark matter,
+  computational astrophysics and high-performance scientific computing.
 url                      : https://academicpages.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -24,21 +26,21 @@ repository               : "academicpages/academicpages.github.io"
 author:
   avatar           : "profile.png"
   name             : "Iván Álvarez-Rios"
-  bio              : "Computational Physicist."
+  bio: "Físico computacional especializado en astrofísica, materia oscura bosónica ultraligera, métodos numéricos y computación científica de alto rendimiento."
   location         : "Morelia, Michoacán, México"
-  employer         : "Universidad Michoacana de San Nicolás de Hidalgo"
+  #employer         : "Universidad Michoacana de San Nicolás de Hidalgo"
   email            : "ivan.alvarez@umich.mx"
 
   # Academic websites
   academia         : # URL
   arxiv            : http://arxiv.org/a/alvarezrios_i_1
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?user=ehr_QqoAAAAJ&hl=es"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
+  orcid            : "https://orcid.org/0000-0003-4266-3374"
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : "https://www.researchgate.net/profile/Ivan-Alvarez-Rios?ev=hdr_xprf"
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
@@ -48,13 +50,13 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "Ivan-alvarez-26"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : #"bsky.app" # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
